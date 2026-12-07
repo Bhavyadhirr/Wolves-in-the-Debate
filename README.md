@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Wolves in the Debate" width="100%">
+  <img src="<img width="2560" height="1440" alt="Wolves in the Debate Banner" src="https://github.com/user-attachments/assets/31d1b7c2-427e-4b4b-be30-64a9dc8bb3a7" />
 </p>
 
 # Wolves in the Debate
