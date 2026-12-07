@@ -291,7 +291,7 @@ Please read these before citing anything above.
 If this is useful, please cite the original paper first, then this repository:
 
 ```bibtex
-@misc{<your-project-name>,
+@misc{Wolves in the Debate,
   author = {Bhavyadhirr V. Bharadwaj},
   title  = {Wolves in the Debate: Adversarial agents in multi-agent LLM debate},
   year   = {2026},
