@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+# real runs:
+torch
+transformers
+accelerate
+datasets
+# optional, for --backend openai:
+openai
